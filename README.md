@@ -1,68 +1,104 @@
 <div align="center">
-  <img src="images/checkno-logo-dark.png" alt="Checkno Logo" width="220" />
-  <h1>Checkno (CheckSayadi) — Public Showcase</h1>
-  <p><strong>Iranian Sayadi Cheque Operations, Batch Processing, QR/OCR & Mobile Platform</strong></p>
-  <p>
-    <img src="https://img.shields.io/badge/Access-Public%20Showcase%20%28No%20Source%20Code%29-blue" />
-    <img src="https://img.shields.io/badge/Backend-Node.js%2022%20%2F%20Express%204-339933?logo=nodedotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Mobile-Expo%20%2F%20React%20Native-000020?logo=expo&logoColor=white" />
-    <img src="https://img.shields.io/badge/Web%20Version-7.6.3%20%2F%207.7.0-2EA44F" />
-    <img src="https://img.shields.io/badge/Mobile%20Version-1.4.4-orange" />
-  </p>
-  <p><strong>English</strong> | <a href="README.fa.md">نسخه فارسی</a></p>
+  <img src="docs/banner.svg" alt="Checkno (CheckSayadi) — Iranian Sayadi Cheque Operations Platform" width="100%" />
+  <br/><br/>
+  [![Access](https://img.shields.io/badge/Access-Public%20Showcase%20%28No%20Source%20Code%29-0ea5e9?style=for-the-badge)](#privacy--source-code-notice)
+  [![Assets](https://img.shields.io/badge/Visual%20Assets-7-34d399?style=for-the-badge)](#complete-visual-gallery)
+  <p><strong>English</strong> | <a href="README.fa.md">نسخه فارسی (مستندات کامل)</a></p>
 </div>
 
-> **Notice:** This repository is a **public showcase** containing only UI previews, branding assets, architecture overview, and technical documentation. **The production source code is kept in a private repository (`mohammas3983/Checkno`) and is intentionally NOT included here.**
+---
+
+## Privacy & Source Code Notice
+
+> This repository is a **public visual showcase** containing **zero source code**, **zero secrets**, and **zero customer/user PII**. Production source code is maintained privately.
 
 ---
 
-## Visual Showcase
+## Executive Overview
 
-| Fintech UI Showcase | Smart Cheque Management Dashboard |
-| :---: | :---: |
-| ![Checkno Fintech UI](images/checkno-fintech-ui-showcase.png) | ![Checkno Dashboard](images/checkno-dashboard-showcase.png) |
+Operational web and mobile platform for Iranian Sayadi cheques covering single & batch transfer-chain inquiries, Excel ingestion/export, QR/OCR review workflows, commercial quotas, customer history, and automated PDF reporting. Private/canonical source: `Checkno` (`v7.6.3` / `v7.7.0` web, `v1.4.4` mobile).
 
-| App Icon | Transparent Brand Mark |
-| :---: | :---: |
-| <img src="images/checkno-app-icon.png" width="140" /> | <img src="images/checkno-logo-transparent.png" width="220" /> |
+## Verified Technology Stack
+
+`Node.js 22 • Express 4.22 • JavaScript • TypeScript • Expo / React Native (v1.4.4) • ExcelJS • Sharp • JSZip • Helmet • bcryptjs • Docker Compose • Nginx • Caddy • MeliPayamak SMS`
 
 ---
 
-## What Checkno Solves
+## Engineering Highlights & Capabilities
 
-Checkno streamlines operational workflows for Iranian **Sayadi cheques**—replacing scattered spreadsheets and manual verification with a unified web & mobile workspace for:
-- Single and bulk transfer-chain inquiries
-- Excel ingestion, validation, merging, and automated PDF/Excel reporting
-- QR decoding and human-in-the-loop OCR / vision review sessions
-- Commercial quotas, customer records, history tracking, and SMS notifications (MeliPayamak)
-- User-scoped AI assistant configuration hooks
+### Modular Express Backend
 
----
+`server.js` (2,430 lines) + 15 domain libraries under `lib/` covering auth, credits/quotas, batch queue, Excel/PDF reports, cheque merging, QR parsing, vision review, upload security, AI registry, and SMS.
 
-## Architecture Overview
+### Security Hardening
 
-```mermaid
-flowchart LR
-    WEB["Web Dashboard (RTL Persian)"] --> API["Node.js 22 / Express 4<br/>(15 Modular lib/ Services)"]
-    MOB["Expo / React Native App<br/>(checkcloud-mobile v1.4.4)"] --> API
-    API --> QUEUE["Batch Queue<br/>Excel / PDF / Merge"]
-    API --> OCR["QR & Vision Review<br/>(qr-scanner / Sharp)"]
-    API --> AUTH["Auth, Quotas & Security<br/>(CSRF/Origin, Helmet, bcryptjs)"]
-    API --> SMS["MeliPayamak SMS"]
-```
+Central CSRF/Origin guard, prototype-pollution stripping, `Permissions-Policy`, `helmet`, rate limiting, `bcryptjs`, and dependency upgrades (`express 4.22.3`, `multer 2.5.0`, `sharp 0.35.6`) cutting npm audit findings from 10 to 3.
 
----
+### Mobile Companion (`v1.4.4`)
 
-## Engineering Highlights
+Expo Router app with inquiry, batch, history, scan, vision, archive, customers, admin controls, AI, and support screens backed by **16 automated test scripts** and compiled Android APKs (`v1.3.4`–`v1.4.2`).
 
-- **Modular Backend:** `server.js` + 15 domain libraries covering auth, credits/quotas, batch queuing, Excel/PDF reports, cheque merging, QR parsing, vision review, upload security, AI registry, and Persian RTL magazine cover generation.
-- **Security Hardening:** Central CSRF/Origin guard, prototype-pollution stripping, `Permissions-Policy`, `helmet`, rate limiting, `bcryptjs`, and dependency upgrades (`express 4.22.3`, `multer 2.5.0`, `sharp 0.35.6`).
-- **Mobile Companion (`v1.4.4`):** Full Expo Router app with inquiry, batch, history, QR scan, vision review, archive, customer management, and admin screens — backed by **16 automated test scripts** and compiled Android APKs (`v1.3.4`–`v1.4.2`).
-- **Deployment Flexibility:** Docker Compose, Nginx, Caddy, and direct-upstream mode (plus legacy ArvanCloud edge worker scripts).
+### Editorial Magazine Generator
+
+Automated RTL Persian editorial CSS & 1200×720 Vazirmatn cover/article bundle generator.
+
+### Flexible Deployment
+
+Docker Compose, Nginx, Caddy, direct-upstream mode, plus legacy ArvanCloud edge worker history (`v7.3`–`v7.6.2`).
 
 ---
 
-## Author
+## Complete Visual Gallery
 
-**MohammadSadegh Ghasemi** — Isfahan University of Technology (IUT)  
-GitHub: [`@mohammas3983`](https://github.com/mohammas3983)
+### 1. `Checkno App Icon`
+- **File:** `images/checkno-app-icon.png` | **Size:** `298.1 KB` | **SHA-256:** `d2762d5f`
+
+![checkno-app-icon](images/checkno-app-icon.png)
+
+### 2. `Checkno Dashboard Showcase`
+- **File:** `images/checkno-dashboard-showcase.png` | **Size:** `1827.5 KB` | **SHA-256:** `4b1b6206`
+
+![checkno-dashboard-showcase](images/checkno-dashboard-showcase.png)
+
+### 3. `Checkno Fintech Ui Showcase`
+- **File:** `images/checkno-fintech-ui-showcase.png` | **Size:** `1673.0 KB` | **SHA-256:** `19aca867`
+
+![checkno-fintech-ui-showcase](images/checkno-fintech-ui-showcase.png)
+
+### 4. `Checkno Logo Dark`
+- **File:** `images/checkno-logo-dark.png` | **Size:** `94.3 KB` | **SHA-256:** `b14df323`
+
+![checkno-logo-dark](images/checkno-logo-dark.png)
+
+### 5. `Checkno Logo Light`
+- **File:** `images/checkno-logo-light.png` | **Size:** `94.3 KB` | **SHA-256:** `b14df323`
+
+![checkno-logo-light](images/checkno-logo-light.png)
+
+### 6. `Checkno Logo Transparent`
+- **File:** `images/checkno-logo-transparent.png` | **Size:** `427.4 KB` | **SHA-256:** `df830f6d`
+
+![checkno-logo-transparent](images/checkno-logo-transparent.png)
+
+### 7. `Checkno Mark`
+- **File:** `images/checkno-mark.svg` | **Size:** `21.7 KB` | **SHA-256:** `2a9ff2e0`
+
+![checkno-mark](images/checkno-mark.svg)
+
+---
+
+## Asset Manifest (with SHA-256)
+
+| # | File | Format | Size | SHA-256 (8) |
+| :---: | --- | :---: | :---: | :---: |
+| 1 | `images/checkno-app-icon.png` | `.png` | `298.1 KB` | `d2762d5f` |
+| 2 | `images/checkno-dashboard-showcase.png` | `.png` | `1827.5 KB` | `4b1b6206` |
+| 3 | `images/checkno-fintech-ui-showcase.png` | `.png` | `1673.0 KB` | `19aca867` |
+| 4 | `images/checkno-logo-dark.png` | `.png` | `94.3 KB` | `b14df323` |
+| 5 | `images/checkno-logo-light.png` | `.png` | `94.3 KB` | `b14df323` |
+| 6 | `images/checkno-logo-transparent.png` | `.png` | `427.4 KB` | `df830f6d` |
+| 7 | `images/checkno-mark.svg` | `.svg` | `21.7 KB` | `2a9ff2e0` |
+
+---
+
+<div align="center"><strong>MohammadSadegh Ghasemi</strong> — Isfahan University of Technology (IUT) • GitHub: <a href="https://github.com/mohammas3983">@mohammas3983</a></div>
