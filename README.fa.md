@@ -2,7 +2,7 @@
 <div align="center">
   <img src="docs/banner.svg" alt="چکنو (CheckSayadi) — پلتفرم وب و موبایل عملیات چک صیادی" width="100%" />
   <br/><br/>
-  [![Access](https://img.shields.io/badge/Access-Public%20Showcase%20%28No%20Source%20Code%29-0ea5e9?style=for-the-badge)](#معرفی-کامل)
+  <a href="#معرفی-کامل"><img alt="Access" src="https://img.shields.io/badge/Access-Public%20Showcase%20%28No%20Source%20Code%29-0ea5e9?style=for-the-badge" /></a>
   <p><strong>فارسی</strong> | <a href="README.md">English Documentation</a></p>
 </div>
 

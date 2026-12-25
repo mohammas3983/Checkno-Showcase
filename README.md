@@ -1,8 +1,8 @@
 <div align="center">
   <img src="docs/banner.svg" alt="Checkno (CheckSayadi) — Iranian Sayadi Cheque Operations Platform" width="100%" />
   <br/><br/>
-  [![Access](https://img.shields.io/badge/Access-Public%20Showcase%20%28No%20Source%20Code%29-0ea5e9?style=for-the-badge)](#privacy--source-code-notice)
-  [![Assets](https://img.shields.io/badge/Visual%20Assets-7-34d399?style=for-the-badge)](#complete-visual-gallery)
+  <a href="#privacy--source-code-notice"><img alt="Access" src="https://img.shields.io/badge/Access-Public%20Showcase%20%28No%20Source%20Code%29-0ea5e9?style=for-the-badge" /></a>
+  <a href="#complete-visual-gallery"><img alt="Assets" src="https://img.shields.io/badge/Visual%20Assets-7-34d399?style=for-the-badge" /></a>
   <p><strong>English</strong> | <a href="README.fa.md">نسخه فارسی (مستندات کامل)</a></p>
 </div>
 
